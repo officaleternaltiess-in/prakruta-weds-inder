@@ -608,7 +608,7 @@
 }
 
 .intro-reveal .intro-ganesh {
-  top: 25.5svh !important;
+  top: 26.8svh !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -626,9 +626,9 @@
 }
 
 .intro-ganesh-img {
-  width: clamp(54px, 14.5vw, 76px) !important;
-  max-width: 80px !important;
-  height: auto !important;
+  height: clamp(64px, 8.8svh, 90px) !important;
+  width: auto !important;
+  max-width: none !important;
   object-fit: contain !important;
   display: block !important;
   margin: 0 auto !important;
@@ -637,13 +637,13 @@
 
 /* Page 1 Yellow Gujarati Mantras */
 .intro-reveal .intro-mantras {
-  top: 35.5svh !important;
+  top: 39.2svh !important;
   z-index: 2 !important;
   pointer-events: none !important;
   display: flex !important;
   flex-direction: column !important;
   align-items: center !important;
-  gap: 1px !important;
+  gap: 2px !important;
   transition: opacity 1.2s ease 0.1s, transform 1.3s cubic-bezier(0.16, 1, 0.3, 1) 0.1s !important;
 }
 
@@ -660,21 +660,21 @@
 }
 
 .intro-reveal .names {
-  top: 44.5svh !important;
+  top: 47.6svh !important;
   display: flex !important;
   flex-direction: column !important;
   align-items: center !important;
   justify-content: center !important;
   line-height: 1.04 !important;
   gap: 0 !important;
-  font-size: clamp(2.15rem, 7.2vw, 3.5rem) !important;
+  font-size: clamp(2.1rem, 7.0vw, 3.35rem) !important;
 }
 
 body.lang-gu .intro-reveal .names {
   font-family: var(--guj-serif) !important;
   font-style: normal !important;
-  font-size: clamp(1.9rem, 6.4vw, 3.05rem) !important;
-  line-height: 1.2 !important;
+  font-size: clamp(1.8rem, 6.0vw, 2.9rem) !important;
+  line-height: 1.18 !important;
 }
 
 .intro-reveal .names .word {
@@ -686,7 +686,7 @@ body.lang-gu .intro-reveal .names {
 
 body.lang-gu .intro-reveal .names .word {
   font-weight: 600 !important;
-  line-height: 1.24 !important;
+  line-height: 1.22 !important;
 }
 
 .intro-reveal .names .weds-wrap {
@@ -701,7 +701,7 @@ body.lang-gu .intro-reveal .names .weds-wrap {
 
 .intro-reveal .names .weds {
   font-family: var(--script), "Parisienne", var(--guj-serif), cursive !important;
-  font-size: clamp(1.5rem, 4.9vw, 2.35rem) !important;
+  font-size: clamp(1.45rem, 4.7vw, 2.25rem) !important;
   font-style: italic !important;
   font-weight: 400 !important;
   color: #f0c86a !important;
@@ -714,17 +714,17 @@ body.lang-gu .intro-reveal .names .weds-wrap {
 body.lang-gu .intro-reveal .names .weds {
   font-family: var(--guj-serif) !important;
   font-style: normal !important;
-  font-size: clamp(1.1rem, 3.6vw, 1.55rem) !important;
+  font-size: clamp(1.05rem, 3.4vw, 1.48rem) !important;
   font-weight: 600 !important;
-  line-height: 1.25 !important;
+  line-height: 1.22 !important;
 }
 
 .intro-reveal .ornament {
-  top: 63svh !important;
+  top: 64.5svh !important;
 }
 
 .intro-reveal .date {
-  top: 67svh !important;
+  top: 68.5svh !important;
   font-family: 'Playfair Display', var(--display), var(--guj-serif), Georgia, serif !important;
   font-variant-numeric: lining-nums !important;
   font-feature-settings: "lnum" 1 !important;
@@ -742,7 +742,7 @@ body.lang-gu .intro-reveal .date {
 }
 
 .intro-reveal .venue {
-  top: 72.5svh !important;
+  top: 73.5svh !important;
   font-family: var(--body), var(--guj-serif), Georgia, serif !important;
   font-style: italic !important;
   font-size: clamp(0.92rem, 2.6vw, 1.15rem) !important;
@@ -754,7 +754,7 @@ body.lang-gu .intro-reveal .venue {
 }
 
 .lotus-cta-group {
-  top: 80svh !important;
+  top: 80.5svh !important;
 }
 
 /* PDF Page 1 Note: Black font for Touch the lotus to enter */
@@ -772,44 +772,66 @@ body.lang-gu .lotus-cta-label {
   letter-spacing: 0.02em !important;
 }
 
+@media (min-width: 520px) and (max-width: 767px) {
+  .intro-bg {
+    object-position: center 16% !important;
+  }
+  .intro-reveal .intro-ganesh {
+    top: 32.5svh !important;
+  }
+  .intro-ganesh-img {
+    height: clamp(54px, 7.6svh, 76px) !important;
+  }
+  .intro-reveal .intro-mantras {
+    top: 42.8svh !important;
+  }
+  .intro-mantra-line {
+    font-size: clamp(0.76rem, 2.2vw, 0.94rem) !important;
+  }
+  .intro-reveal .names {
+    top: 50svh !important;
+  }
+}
+
 @media (min-width: 768px) {
   .intro-jhoomer {
     top: -36px !important;
     width: clamp(165px, 15vw, 210px) !important;
   }
   .intro-reveal .intro-ganesh {
-    top: 24.5svh !important;
+    top: 26svh !important;
   }
   .intro-ganesh-img {
-    width: clamp(68px, 7.5vw, 94px) !important;
-    max-width: 96px !important;
+    height: clamp(72px, 9.2svh, 108px) !important;
+    width: auto !important;
+    max-width: none !important;
   }
   .intro-reveal .intro-mantras {
-    top: 35svh !important;
+    top: 38.8svh !important;
   }
   .intro-mantra-line {
     font-size: clamp(0.98rem, 1.45vw, 1.22rem) !important;
   }
   .intro-reveal .names {
-    top: 43.5svh !important;
-    font-size: clamp(3.1rem, 5.0vw, 4.6rem) !important;
+    top: 47svh !important;
+    font-size: clamp(3.0rem, 4.8vw, 4.4rem) !important;
   }
   body.lang-gu .intro-reveal .names {
-    font-size: clamp(2.55rem, 4.2vw, 3.8rem) !important;
+    font-size: clamp(2.45rem, 4.0vw, 3.6rem) !important;
   }
   .intro-reveal .ornament {
-    top: 63.5svh !important;
+    top: 65svh !important;
   }
   .intro-reveal .date {
-    top: 67.5svh !important;
+    top: 69svh !important;
     font-size: clamp(1.02rem, 1.7vw, 1.3rem) !important;
   }
   .intro-reveal .venue {
-    top: 73svh !important;
+    top: 74svh !important;
     font-size: clamp(1.02rem, 1.5vw, 1.25rem) !important;
   }
   .lotus-cta-group {
-    top: 80svh !important;
+    top: 80.5svh !important;
   }
 }
 
@@ -827,22 +849,24 @@ body.lang-gu .lotus-cta-label {
     align-items: center !important;
     justify-content: center !important;
     overflow: hidden !important;
+    padding-bottom: 6.5svh !important;
   }
   .invite-arch-frame {
-    width: max(134vw, 66svh) !important;
+    width: 121vw !important;
     max-width: none !important;
-    height: auto !important;
+    height: 83svh !important;
+    object-fit: fill !important;
   }
 }
 
 .invite-text-content {
   pointer-events: none !important;
   position: absolute !important;
-  top: 47.5% !important;
+  top: 48.5% !important;
   left: 50% !important;
   transform: translate(-50%, -50%) !important;
   width: 100% !important;
-  max-width: min(296px, 78vw) !important;
+  max-width: min(322px, 80vw) !important;
   height: auto !important;
   max-height: none !important;
   z-index: 3 !important;
@@ -865,7 +889,7 @@ body.lang-gu .lotus-cta-label {
   pointer-events: auto !important;
   z-index: 30 !important;
   position: absolute !important;
-  bottom: clamp(10px, 2svh, 22px) !important;
+  bottom: clamp(6px, 1.3svh, 14px) !important;
   left: 0 !important;
   right: 0 !important;
   margin: 0 auto !important;
@@ -890,7 +914,7 @@ body.lang-gu .lotus-cta-label {
 
 .inv-ganesh-img {
   display: block !important;
-  width: clamp(42px, 11vw, 56px) !important;
+  width: clamp(50px, 13.5vw, 68px) !important;
   max-height: none !important;
   height: auto !important;
   object-fit: contain !important;
@@ -907,15 +931,15 @@ body.lang-gu .lotus-cta-label {
   flex-direction: column !important;
   align-items: center !important;
   justify-content: center !important;
-  gap: 1px !important;
-  margin: 1px auto 4px !important;
+  gap: 2px !important;
+  margin: 2px auto 6px !important;
 }
 
 .inv-mantra-line {
   font-family: var(--guj-serif) !important;
-  font-size: clamp(0.58rem, 1.85vw, 0.78rem) !important;
+  font-size: clamp(0.70rem, 2.2vw, 0.90rem) !important;
   font-weight: 600 !important;
-  line-height: 1.28 !important;
+  line-height: 1.32 !important;
   color: #8c1e30 !important;
   margin: 0 !important;
   white-space: nowrap !important;
@@ -923,15 +947,15 @@ body.lang-gu .lotus-cta-label {
 }
 
 .inv-blessing-header {
-  margin: 0 auto 3px !important;
-  max-width: 88% !important;
+  margin: 0 auto 5px !important;
+  max-width: 94% !important;
 }
 
 .inv-blessing-title {
   font-family: var(--body), var(--guj-serif) !important;
   font-style: italic !important;
-  font-size: clamp(0.68rem, 2.0vw, 0.86rem) !important;
-  line-height: 1.22 !important;
+  font-size: clamp(0.84rem, 2.6vw, 1.05rem) !important;
+  line-height: 1.25 !important;
   letter-spacing: 0.01em !important;
   text-transform: none !important;
   color: #6e4a42 !important;
@@ -942,15 +966,15 @@ body.lang-gu .lotus-cta-label {
 body.lang-gu .inv-blessing-title {
   font-family: var(--guj-serif) !important;
   font-style: normal !important;
-  font-size: clamp(0.64rem, 1.9vw, 0.82rem) !important;
-  line-height: 1.28 !important;
+  font-size: clamp(0.78rem, 2.4vw, 0.98rem) !important;
+  line-height: 1.32 !important;
 }
 
 .inv-thin-line {
-  width: 54% !important;
+  width: 60% !important;
   height: 1px !important;
   background: linear-gradient(90deg, transparent, rgba(199, 146, 62, 0.45), transparent) !important;
-  margin: 4px auto !important;
+  margin: 6px auto !important;
 }
 
 .inv-lotus-div {
@@ -970,12 +994,12 @@ body.lang-gu .inv-blessing-title {
 
 .inv-person-name {
   font-family: var(--display), var(--guj-serif) !important;
-  font-size: clamp(1.24rem, 4.0vw, 1.75rem) !important;
+  font-size: clamp(1.85rem, 6.0vw, 2.45rem) !important;
   font-style: italic !important;
   font-weight: 600 !important;
   color: #c5903b !important;
   line-height: 1.08 !important;
-  margin: 0 0 2px !important;
+  margin: 0 0 4px !important;
   text-align: center !important;
   text-shadow: 0 0 16px rgba(197, 144, 59, 0.35) !important;
 }
@@ -983,32 +1007,32 @@ body.lang-gu .inv-blessing-title {
 body.lang-gu .inv-person-name {
   font-family: var(--guj-serif) !important;
   font-style: normal !important;
-  font-size: clamp(1.12rem, 3.6vw, 1.56rem) !important;
+  font-size: clamp(1.56rem, 5.0vw, 2.1rem) !important;
   line-height: 1.22 !important;
 }
 
 .inv-parent-line {
   font-family: var(--display), var(--guj-serif) !important;
   font-style: normal !important;
-  font-size: clamp(0.66rem, 1.95vw, 0.84rem) !important;
+  font-size: clamp(0.84rem, 2.55vw, 1.04rem) !important;
   font-weight: 600 !important;
-  line-height: 1.22 !important;
+  line-height: 1.28 !important;
   color: #3a2e2b !important;
-  margin: 0 0 2px !important;
+  margin: 0 0 3px !important;
 }
 
 body.lang-gu .inv-parent-line {
   font-family: var(--guj-serif) !important;
-  font-size: clamp(0.62rem, 1.85vw, 0.78rem) !important;
-  line-height: 1.28 !important;
+  font-size: clamp(0.78rem, 2.35vw, 0.96rem) !important;
+  line-height: 1.32 !important;
 }
 
 .inv-grandparent-line {
   font-family: var(--display), var(--guj-serif) !important;
   font-style: normal !important;
-  font-size: clamp(0.66rem, 1.95vw, 0.84rem) !important;
+  font-size: clamp(0.82rem, 2.45vw, 1.0rem) !important;
   font-weight: 600 !important;
-  line-height: 1.2 !important;
+  line-height: 1.22 !important;
   color: #3a2e2b !important;
   margin: 0 !important;
 }
@@ -1017,20 +1041,20 @@ body.lang-gu .inv-parent-line {
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-  margin: 1px 0 !important;
+  margin: 4px 0 !important;
   line-height: 1 !important;
 }
 
 .inv-amp-symbol {
   font-family: var(--script), "Parisienne", cursive !important;
-  font-size: clamp(1.05rem, 3.2vw, 1.4rem) !important;
+  font-size: clamp(1.45rem, 4.4vw, 1.85rem) !important;
   color: #d8a957 !important;
   text-shadow: 0 0 12px rgba(216, 169, 87, 0.4) !important;
 }
 
 .inv-kicker {
   font-family: "Great Vibes", var(--guj-serif), cursive !important;
-  font-size: clamp(1.05rem, 3.2vw, 1.35rem) !important;
+  font-size: clamp(1.18rem, 3.6vw, 1.5rem) !important;
   font-weight: 400 !important;
   color: #8c1e30 !important;
   line-height: 1.2 !important;
@@ -1043,11 +1067,11 @@ body.lang-gu .inv-parent-line {
   opacity: 1 !important;
   transform: none !important;
   animation: none !important;
-  margin-top: 2px !important;
+  margin-top: 3px !important;
   padding-top: 0 !important;
   border-top: none !important;
   width: 100% !important;
-  gap: 1px !important;
+  gap: 2px !important;
   display: flex !important;
   flex-direction: column !important;
   align-items: center !important;
@@ -1056,10 +1080,10 @@ body.lang-gu .inv-parent-line {
 .inv-on-label {
   font-family: var(--body), var(--guj-serif) !important;
   font-style: italic !important;
-  font-size: clamp(0.66rem, 1.9vw, 0.82rem) !important;
+  font-size: clamp(0.82rem, 2.4vw, 0.98rem) !important;
   font-weight: 600 !important;
   color: #6e4a42 !important;
-  line-height: 1.12 !important;
+  line-height: 1.15 !important;
   margin: 0 !important;
 }
 
@@ -1074,61 +1098,61 @@ body.lang-gu .inv-on-label {
   font-family: 'Playfair Display', var(--display), var(--guj-serif) !important;
   font-variant-numeric: lining-nums !important;
   font-feature-settings: "lnum" 1 !important;
-  font-size: clamp(0.8rem, 2.4vw, 1.02rem) !important;
+  font-size: clamp(1.06rem, 3.3vw, 1.34rem) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.03em !important;
+  letter-spacing: 0.04em !important;
   color: #8c1e30 !important;
-  margin: 0 0 1px !important;
-  line-height: 1.18 !important;
+  margin: 0 0 2px !important;
+  line-height: 1.2 !important;
   text-align: center !important;
 }
 
 body.lang-gu .inv-date {
   font-family: var(--guj-serif) !important;
-  font-size: clamp(0.76rem, 2.25vw, 0.96rem) !important;
+  font-size: clamp(0.98rem, 3.0vw, 1.24rem) !important;
 }
 
 .inv-venue {
   opacity: 1 !important;
   transform: none !important;
   animation: none !important;
-  max-width: 82% !important;
-  line-height: 1.22 !important;
-  margin: 1px auto 0 !important;
+  max-width: 74% !important;
+  line-height: 1.25 !important;
+  margin: 2px auto 0 !important;
   text-align: center !important;
   font-style: normal !important;
 }
 
 .inv-venue-bold {
   font-family: 'Playfair Display', var(--display), var(--guj-serif) !important;
-  font-size: clamp(0.82rem, 2.5vw, 1.04rem) !important;
+  font-size: clamp(1.02rem, 3.15vw, 1.28rem) !important;
   font-weight: 700 !important;
   font-style: normal !important;
   color: #3a2e2b !important;
   letter-spacing: 0.01em !important;
   display: inline-block !important;
-  line-height: 1.2 !important;
+  line-height: 1.22 !important;
 }
 
 body.lang-gu .inv-venue-bold {
   font-family: var(--guj-serif) !important;
-  font-size: clamp(0.76rem, 2.25vw, 0.96rem) !important;
+  font-size: clamp(0.94rem, 2.85vw, 1.16rem) !important;
 }
 
 .inv-venue-normal {
   font-family: var(--body), var(--guj-serif) !important;
-  font-size: clamp(0.64rem, 1.9vw, 0.82rem) !important;
+  font-size: clamp(0.80rem, 2.4vw, 0.98rem) !important;
   font-style: italic !important;
   font-weight: 500 !important;
   color: #4a3b34 !important;
   display: inline-block !important;
-  line-height: 1.22 !important;
+  line-height: 1.26 !important;
 }
 
 body.lang-gu .inv-venue-normal {
   font-family: var(--guj-serif) !important;
   font-style: normal !important;
-  font-size: clamp(0.60rem, 1.8vw, 0.76rem) !important;
+  font-size: clamp(0.76rem, 2.25vw, 0.92rem) !important;
 }
 
 /* ===================================================================
@@ -1636,60 +1660,106 @@ body.lang-gu .inv-venue-normal {
 }
 
 @media (min-width: 768px) {
+  .invite-card-wrap {
+    padding-bottom: 10svh !important;
+  }
+  .invite-arch-frame {
+    width: min(95vw, 152svh) !important;
+    max-width: 1220px !important;
+    height: 81svh !important;
+    object-fit: fill !important;
+  }
   .invite-text-content {
-    top: 48.5% !important;
+    top: 50.5% !important;
     transform: translate(-50%, -50%) !important;
-    max-width: min(500px, 46vw) !important;
+    max-width: min(560px, 50vw) !important;
     max-height: none !important;
   }
+  .inv-ganesh-wrap {
+    margin: 0 auto 2px !important;
+  }
   .inv-ganesh-img {
-    width: clamp(58px, 6vw, 78px) !important;
+    height: clamp(32px, 4.4svh, 44px) !important;
+    width: auto !important;
+  }
+  .inv-mantras-wrap {
+    margin: 1px auto 3px !important;
+    gap: 1px !important;
   }
   .inv-mantra-line {
-    font-size: clamp(0.84rem, 1.15vw, 1.0rem) !important;
+    font-size: clamp(0.76rem, 1.05vw, 0.94rem) !important;
+    line-height: 1.22 !important;
   }
   .inv-blessing-header {
-    margin-bottom: 6px !important;
-  }
-  .inv-blessing-title {
-    font-size: clamp(0.88rem, 1.25vw, 1.04rem) !important;
-  }
-  .inv-thin-line {
-    margin: 5px auto !important;
-  }
-  .inv-person-name {
-    font-size: clamp(1.65rem, 2.5vw, 2.2rem) !important;
     margin-bottom: 3px !important;
   }
+  .inv-blessing-title {
+    font-size: clamp(0.84rem, 1.15vw, 1.0rem) !important;
+    line-height: 1.18 !important;
+  }
+  body.lang-gu .inv-blessing-title {
+    font-size: clamp(0.78rem, 1.08vw, 0.94rem) !important;
+  }
+  .inv-thin-line {
+    margin: 3px auto !important;
+  }
+  .inv-person-name {
+    font-size: clamp(1.55rem, 2.35vw, 2.1rem) !important;
+    margin-bottom: 1px !important;
+    line-height: 1.06 !important;
+  }
   body.lang-gu .inv-person-name {
-    font-size: clamp(1.45rem, 2.1vw, 1.9rem) !important;
+    font-size: clamp(1.38rem, 2.0vw, 1.82rem) !important;
+    line-height: 1.16 !important;
   }
   .inv-parent-line {
-    font-size: clamp(0.82rem, 1.18vw, 0.98rem) !important;
-    margin-bottom: 4px !important;
+    font-size: clamp(0.78rem, 1.08vw, 0.94rem) !important;
+    line-height: 1.18 !important;
+    margin-bottom: 1px !important;
+  }
+  body.lang-gu .inv-parent-line {
+    font-size: clamp(0.74rem, 1.02vw, 0.88rem) !important;
+    line-height: 1.22 !important;
   }
   .inv-mid-amp-wrap {
-    margin: 4px 0 !important;
+    margin: 1px 0 !important;
+  }
+  .inv-amp-symbol {
+    font-size: clamp(1.15rem, 1.7vw, 1.45rem) !important;
   }
   .inv-kicker {
-    margin: 8px 0 6px !important;
+    margin: 4px 0 3px !important;
   }
   .inv-meta {
-    margin-top: 6px !important;
-    gap: 3px !important;
+    margin-top: 2px !important;
+    gap: 1px !important;
+  }
+  .inv-on-label {
+    font-size: clamp(0.74rem, 1.0vw, 0.88rem) !important;
   }
   .inv-date {
-    font-size: clamp(0.95rem, 1.4vw, 1.16rem) !important;
-    margin-bottom: 2px !important;
+    font-size: clamp(0.94rem, 1.35vw, 1.16rem) !important;
+    margin-bottom: 1px !important;
+  }
+  body.lang-gu .inv-date {
+    font-size: clamp(0.88rem, 1.22vw, 1.08rem) !important;
   }
   .inv-venue {
-    margin-top: 2px !important;
+    margin-top: 1px !important;
+    max-width: 90% !important;
+    line-height: 1.18 !important;
   }
   .inv-venue-bold {
-    font-size: clamp(1.02rem, 1.55vw, 1.28rem) !important;
+    font-size: clamp(0.96rem, 1.38vw, 1.18rem) !important;
+  }
+  body.lang-gu .inv-venue-bold {
+    font-size: clamp(0.9rem, 1.25vw, 1.1rem) !important;
   }
   .inv-venue-normal {
-    font-size: clamp(0.84rem, 1.2vw, 0.98rem) !important;
+    font-size: clamp(0.76rem, 1.05vw, 0.92rem) !important;
+  }
+  body.lang-gu .inv-venue-normal {
+    font-size: clamp(0.72rem, 1.0vw, 0.86rem) !important;
   }
 }
 
@@ -2264,7 +2334,7 @@ sup {
 
 .inv-ganesh-img {
   display: block !important;
-  width: clamp(42px, 11vw, 56px) !important;
+  width: clamp(50px, 13.5vw, 68px) !important;
   max-height: none !important;
   height: auto !important;
   object-fit: contain !important;
@@ -2276,7 +2346,8 @@ sup {
 
 @media (min-width: 768px) {
   .inv-ganesh-img {
-    width: clamp(54px, 5.5vw, 72px) !important;
+    height: clamp(32px, 4.4svh, 44px) !important;
+    width: auto !important;
   }
 }
 
@@ -2718,8 +2789,8 @@ body.lang-gu .rsvp-cal-btn {
   }
 
   .inv-cta {
-    bottom: clamp(8px, 1.8svh, 18px) !important;
-    gap: 5px !important;
+    bottom: clamp(6px, 1.3svh, 14px) !important;
+    gap: 4px !important;
   }
 
   .inv-scroll-guide {
@@ -2757,18 +2828,68 @@ body.lang-gu .rsvp-cal-btn {
     justify-content: center !important;
     text-align: center !important;
   }
+
+  /* Ensure Mobile English Screen 03 stays 100% clear of arch scallop, pillars, & corner lotuses */
+  body.lang-en .invite-text-content {
+    top: 48.5% !important;
+  }
+  body.lang-en .inv-ganesh-img {
+    width: clamp(46px, 12vw, 58px) !important;
+  }
+  body.lang-en .inv-mantra-line {
+    font-size: clamp(0.58rem, 1.8vw, 0.78rem) !important;
+  }
+  body.lang-en .inv-blessing-title {
+    font-size: clamp(0.76rem, 2.3vw, 0.94rem) !important;
+    line-height: 1.22 !important;
+  }
+  body.lang-en .inv-thin-line {
+    margin: 4px auto !important;
+  }
+  body.lang-en .inv-person-name {
+    font-size: clamp(1.52rem, 4.9vw, 2.05rem) !important;
+    margin-bottom: 2px !important;
+  }
+  body.lang-en .inv-parent-line {
+    font-size: clamp(0.74rem, 2.18vw, 0.92rem) !important;
+    line-height: 1.22 !important;
+    max-width: 90% !important;
+    margin: 0 auto 2px !important;
+  }
+  body.lang-en .inv-mid-amp-wrap {
+    margin: 2px 0 !important;
+  }
+  body.lang-en .inv-on-label {
+    font-size: clamp(0.68rem, 2.0vw, 0.84rem) !important;
+    line-height: 1.05 !important;
+  }
+  body.lang-en .inv-date {
+    font-size: clamp(0.95rem, 2.9vw, 1.18rem) !important;
+    margin-bottom: 1px !important;
+  }
+  body.lang-en .inv-venue {
+    max-width: 82% !important;
+    margin-top: 1px !important;
+  }
+  body.lang-en .inv-venue-bold {
+    font-size: clamp(0.92rem, 2.8vw, 1.14rem) !important;
+  }
+  body.lang-en .inv-venue-normal {
+    font-size: clamp(0.72rem, 2.1vw, 0.88rem) !important;
+    line-height: 1.22 !important;
+  }
 }
 
 @media (min-width: 768px) {
   .invite-text-content {
-    top: 51.5% !important;
-    max-width: min(460px, 44vw) !important;
+    top: 50.5% !important;
+    max-width: min(560px, 50vw) !important;
   }
   .inv-venue {
-    max-width: 92% !important;
+    max-width: 90% !important;
   }
   .inv-cta {
-    bottom: clamp(14px, 2.2svh, 28px) !important;
+    bottom: clamp(8px, 1.5svh, 18px) !important;
   }
 }
 
