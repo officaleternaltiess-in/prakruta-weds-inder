@@ -55,8 +55,8 @@ window.__WEDDING_CONFIG__ = {
       lotusAria: "પ્રકૃતા અને ઇન્દ્રના લગ્ન આમંત્રણમાં પ્રવેશવા કમળને સ્પર્શ કરો",
 
       // Page 2 Main Invitation Arch
-      invMantrasLine1: "|| જય સધી માં ||\u00A0\u00A0\u00A0\u00A0|| જય સિકોતર માં ||",
-      invMantrasLine2: "|| જય નારસંગવીર મહારાજ ||\u00A0\u00A0\u00A0\u00A0|| જય ગોગા મહારાજ ||",
+      invMantrasLine1: "|| જય સધી માં ||\u00A0\u00A0|| જય સિકોતર માં ||",
+      invMantrasLine2: "|| જય નારસંગવીર મહારાજ ||\u00A0\u00A0|| જય ગોગા મહારાજ ||",
       invBlessingHtml: "અત્યંત હર્ષ અને ઉલ્લાસ સાથે, અમે આપને<br>શુભ લગ્ન પ્રસંગે સહર્ષ આમંત્રિત કરીએ છીએ",
       brideName: "પ્રકૃતા",
       brideLinesHtml:
@@ -116,7 +116,8 @@ window.__WEDDING_CONFIG__ = {
             "સવારે ૧૧ કલાકે"
           ],
           venueLines: [
-            "શુભ લગ્ન સ્થળ - અલાઈવ રેસ્ટોરન્ટ એન્ડ પાર્ટી પ્લોટ"
+            "શુભ લગ્ન સ્થળ -",
+            "અલાઈવ રેસ્ટોરન્ટ એન્ડ પાર્ટી પ્લોટ"
           ],
           subtitle: "",
           mapUrl: "https://www.google.com/maps/search/?api=1&query=Alive%20Restaurant%20%26%20Party%20Plot%2C%20Near%20Jodnapura%2C%20Deesa%20-%20Palanpur%20Hwy%2C%20Palanpur%2C%20Chadotar%2C%20Gujarat%20385001%2C%20India",
@@ -265,8 +266,8 @@ window.__WEDDING_CONFIG__ = {
       lotusAria: "Touch the lotus to enter Prakruta and Inder's wedding invitation",
 
       // Page 2 Main Invitation Arch (Mantras stay Gujarati; rest in English matching PDF Page 2)
-      invMantrasLine1: "|| જય સધી માં ||\u00A0\u00A0\u00A0\u00A0|| જય સિકોતર માં ||",
-      invMantrasLine2: "|| જય નારસંગવીર મહારાજ ||\u00A0\u00A0\u00A0\u00A0|| જય ગોગા મહારાજ ||",
+      invMantrasLine1: "|| જય સધી માં ||\u00A0\u00A0|| જય સિકોતર માં ||",
+      invMantrasLine2: "|| જય નારસંગવીર મહારાજ ||\u00A0\u00A0|| જય ગોગા મહારાજ ||",
       invBlessingHtml: "With immense joy and happiness, we cordially invite<br>you to celebrate the wedding ceremony of",
       brideName: "Prakruta",
       brideLinesHtml:
@@ -282,7 +283,7 @@ window.__WEDDING_CONFIG__ = {
       invOnLabel: "On",
       invDateHtml: "29<sup>th</sup> January 2027 At",
       invVenueBold: "Alive Restaurant &amp; Party Plot,",
-      invVenueNormal: "Near Jodnapur, Deesa – Palanpur Highway,<br>Palanpur.",
+      invVenueNormal: "Near Jodnapur, Deesa –<br>Palanpur Highway, Palanpur.",
       scrollExplore: "SCROLL TO EXPLORE",
       viewEvents: "View Events",
 

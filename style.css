@@ -604,11 +604,11 @@
    =================================================================== */
 .intro-jhoomer {
   top: -42px !important;
-  width: clamp(132px, 27vw, 156px) !important;
+  width: clamp(130px, 26vw, 152px) !important;
 }
 
 .intro-reveal .intro-ganesh {
-  top: 26.8svh !important;
+  top: 27.5svh !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -626,24 +626,24 @@
 }
 
 .intro-ganesh-img {
-  height: clamp(64px, 8.8svh, 90px) !important;
-  width: auto !important;
-  max-width: none !important;
+  width: clamp(48px, 13vw, 66px) !important;
+  max-width: 72px !important;
+  height: auto !important;
   object-fit: contain !important;
   display: block !important;
   margin: 0 auto !important;
   filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.85)) drop-shadow(0 0 14px rgba(255, 224, 71, 0.48)) !important;
 }
 
-/* Page 1 Yellow Gujarati Mantras */
+/* Page 1 Yellow Gujarati Mantras — Clear breathing space below Ganesh */
 .intro-reveal .intro-mantras {
-  top: 39.2svh !important;
+  top: 38.5svh !important;
   z-index: 2 !important;
   pointer-events: none !important;
   display: flex !important;
   flex-direction: column !important;
   align-items: center !important;
-  gap: 2px !important;
+  gap: 3px !important;
   transition: opacity 1.2s ease 0.1s, transform 1.3s cubic-bezier(0.16, 1, 0.3, 1) 0.1s !important;
 }
 
@@ -660,21 +660,21 @@
 }
 
 .intro-reveal .names {
-  top: 47.6svh !important;
+  top: 47.5svh !important;
   display: flex !important;
   flex-direction: column !important;
   align-items: center !important;
   justify-content: center !important;
   line-height: 1.04 !important;
   gap: 0 !important;
-  font-size: clamp(2.1rem, 7.0vw, 3.35rem) !important;
+  font-size: clamp(2.15rem, 7.2vw, 3.5rem) !important;
 }
 
 body.lang-gu .intro-reveal .names {
   font-family: var(--guj-serif) !important;
   font-style: normal !important;
-  font-size: clamp(1.8rem, 6.0vw, 2.9rem) !important;
-  line-height: 1.18 !important;
+  font-size: clamp(1.85rem, 6.2vw, 2.95rem) !important;
+  line-height: 1.2 !important;
 }
 
 .intro-reveal .names .word {
@@ -701,7 +701,7 @@ body.lang-gu .intro-reveal .names .weds-wrap {
 
 .intro-reveal .names .weds {
   font-family: var(--script), "Parisienne", var(--guj-serif), cursive !important;
-  font-size: clamp(1.45rem, 4.7vw, 2.25rem) !important;
+  font-size: clamp(1.5rem, 4.9vw, 2.35rem) !important;
   font-style: italic !important;
   font-weight: 400 !important;
   color: #f0c86a !important;
@@ -714,13 +714,13 @@ body.lang-gu .intro-reveal .names .weds-wrap {
 body.lang-gu .intro-reveal .names .weds {
   font-family: var(--guj-serif) !important;
   font-style: normal !important;
-  font-size: clamp(1.05rem, 3.4vw, 1.48rem) !important;
+  font-size: clamp(1.08rem, 3.5vw, 1.5rem) !important;
   font-weight: 600 !important;
-  line-height: 1.22 !important;
+  line-height: 1.25 !important;
 }
 
 .intro-reveal .ornament {
-  top: 64.5svh !important;
+  top: 65.5svh !important;
 }
 
 .intro-reveal .date {
@@ -772,42 +772,20 @@ body.lang-gu .lotus-cta-label {
   letter-spacing: 0.02em !important;
 }
 
-@media (min-width: 520px) and (max-width: 767px) {
-  .intro-bg {
-    object-position: center 16% !important;
-  }
-  .intro-reveal .intro-ganesh {
-    top: 32.5svh !important;
-  }
-  .intro-ganesh-img {
-    height: clamp(54px, 7.6svh, 76px) !important;
-  }
-  .intro-reveal .intro-mantras {
-    top: 42.8svh !important;
-  }
-  .intro-mantra-line {
-    font-size: clamp(0.76rem, 2.2vw, 0.94rem) !important;
-  }
-  .intro-reveal .names {
-    top: 50svh !important;
-  }
-}
-
 @media (min-width: 768px) {
   .intro-jhoomer {
     top: -36px !important;
     width: clamp(165px, 15vw, 210px) !important;
   }
   .intro-reveal .intro-ganesh {
-    top: 26svh !important;
+    top: 26.5svh !important;
   }
   .intro-ganesh-img {
-    height: clamp(72px, 9.2svh, 108px) !important;
-    width: auto !important;
-    max-width: none !important;
+    width: clamp(62px, 6.8vw, 84px) !important;
+    max-width: 88px !important;
   }
   .intro-reveal .intro-mantras {
-    top: 38.8svh !important;
+    top: 38.5svh !important;
   }
   .intro-mantra-line {
     font-size: clamp(0.98rem, 1.45vw, 1.22rem) !important;
@@ -820,7 +798,7 @@ body.lang-gu .lotus-cta-label {
     font-size: clamp(2.45rem, 4.0vw, 3.6rem) !important;
   }
   .intro-reveal .ornament {
-    top: 65svh !important;
+    top: 66svh !important;
   }
   .intro-reveal .date {
     top: 69svh !important;
@@ -842,19 +820,19 @@ body.lang-gu .lotus-cta-label {
 }
 
 /* ===================================================================
-   SCREEN 03 — MAIN INVITATION CARD CONTENT (PROPORTIONED TO FIT INNER ARCH)
+   SCREEN 03 — MAIN INVITATION CARD CONTENT (PROPORTIONED FRAME + LARGER READABLE TEXT)
    =================================================================== */
 @media (max-width: 1023px) {
   .invite-card-wrap {
     align-items: center !important;
     justify-content: center !important;
+    padding: 1svh 0 6.5svh !important;
     overflow: hidden !important;
-    padding-bottom: 6.5svh !important;
   }
   .invite-arch-frame {
-    width: 121vw !important;
+    width: min(116vw, 560px) !important;
     max-width: none !important;
-    height: 83svh !important;
+    height: clamp(620px, 85svh, 820px) !important;
     object-fit: fill !important;
   }
 }
@@ -862,11 +840,11 @@ body.lang-gu .lotus-cta-label {
 .invite-text-content {
   pointer-events: none !important;
   position: absolute !important;
-  top: 48.5% !important;
+  top: 48.2% !important;
   left: 50% !important;
   transform: translate(-50%, -50%) !important;
   width: 100% !important;
-  max-width: min(322px, 80vw) !important;
+  max-width: min(304px, 74vw) !important;
   height: auto !important;
   max-height: none !important;
   z-index: 3 !important;
@@ -893,6 +871,7 @@ body.lang-gu .lotus-cta-label {
   left: 0 !important;
   right: 0 !important;
   margin: 0 auto !important;
+  gap: 4px !important;
 }
 
 .inv-btn, .inv-scroll-guide {
@@ -900,7 +879,7 @@ body.lang-gu .lotus-cta-label {
 }
 
 .inv-scroll-guide {
-  margin-bottom: 2px !important;
+  margin-bottom: 1px !important;
 }
 
 .inv-ganesh-wrap {
@@ -914,7 +893,7 @@ body.lang-gu .lotus-cta-label {
 
 .inv-ganesh-img {
   display: block !important;
-  width: clamp(50px, 13.5vw, 68px) !important;
+  width: clamp(46px, 12vw, 58px) !important;
   max-height: none !important;
   height: auto !important;
   object-fit: contain !important;
@@ -937,7 +916,7 @@ body.lang-gu .lotus-cta-label {
 
 .inv-mantra-line {
   font-family: var(--guj-serif) !important;
-  font-size: clamp(0.70rem, 2.2vw, 0.90rem) !important;
+  font-size: clamp(0.58rem, 1.8vw, 0.76rem) !important;
   font-weight: 600 !important;
   line-height: 1.32 !important;
   color: #8c1e30 !important;
@@ -947,15 +926,15 @@ body.lang-gu .lotus-cta-label {
 }
 
 .inv-blessing-header {
-  margin: 0 auto 5px !important;
-  max-width: 94% !important;
+  margin: 0 auto 4px !important;
+  max-width: 86% !important;
 }
 
 .inv-blessing-title {
   font-family: var(--body), var(--guj-serif) !important;
   font-style: italic !important;
-  font-size: clamp(0.84rem, 2.6vw, 1.05rem) !important;
-  line-height: 1.25 !important;
+  font-size: clamp(0.84rem, 2.5vw, 1.02rem) !important;
+  line-height: 1.28 !important;
   letter-spacing: 0.01em !important;
   text-transform: none !important;
   color: #6e4a42 !important;
@@ -966,15 +945,15 @@ body.lang-gu .lotus-cta-label {
 body.lang-gu .inv-blessing-title {
   font-family: var(--guj-serif) !important;
   font-style: normal !important;
-  font-size: clamp(0.78rem, 2.4vw, 0.98rem) !important;
-  line-height: 1.32 !important;
+  font-size: clamp(0.78rem, 2.3vw, 0.95rem) !important;
+  line-height: 1.36 !important;
 }
 
 .inv-thin-line {
-  width: 60% !important;
+  width: 58% !important;
   height: 1px !important;
   background: linear-gradient(90deg, transparent, rgba(199, 146, 62, 0.45), transparent) !important;
-  margin: 6px auto !important;
+  margin: 5px auto !important;
 }
 
 .inv-lotus-div {
@@ -994,12 +973,12 @@ body.lang-gu .inv-blessing-title {
 
 .inv-person-name {
   font-family: var(--display), var(--guj-serif) !important;
-  font-size: clamp(1.85rem, 6.0vw, 2.45rem) !important;
+  font-size: clamp(1.68rem, 5.4vw, 2.2rem) !important;
   font-style: italic !important;
   font-weight: 600 !important;
   color: #c5903b !important;
-  line-height: 1.08 !important;
-  margin: 0 0 4px !important;
+  line-height: 1.1 !important;
+  margin: 0 0 3px !important;
   text-align: center !important;
   text-shadow: 0 0 16px rgba(197, 144, 59, 0.35) !important;
 }
@@ -1007,32 +986,33 @@ body.lang-gu .inv-blessing-title {
 body.lang-gu .inv-person-name {
   font-family: var(--guj-serif) !important;
   font-style: normal !important;
-  font-size: clamp(1.56rem, 5.0vw, 2.1rem) !important;
-  line-height: 1.22 !important;
+  font-size: clamp(1.45rem, 4.6vw, 1.92rem) !important;
+  line-height: 1.24 !important;
 }
 
 .inv-parent-line {
   font-family: var(--display), var(--guj-serif) !important;
   font-style: normal !important;
-  font-size: clamp(0.84rem, 2.55vw, 1.04rem) !important;
+  font-size: clamp(0.78rem, 2.3vw, 0.95rem) !important;
   font-weight: 600 !important;
   line-height: 1.28 !important;
   color: #3a2e2b !important;
-  margin: 0 0 3px !important;
+  max-width: 92% !important;
+  margin: 0 auto 3px !important;
 }
 
 body.lang-gu .inv-parent-line {
   font-family: var(--guj-serif) !important;
-  font-size: clamp(0.78rem, 2.35vw, 0.96rem) !important;
-  line-height: 1.32 !important;
+  font-size: clamp(0.76rem, 2.25vw, 0.92rem) !important;
+  line-height: 1.35 !important;
 }
 
 .inv-grandparent-line {
   font-family: var(--display), var(--guj-serif) !important;
   font-style: normal !important;
-  font-size: clamp(0.82rem, 2.45vw, 1.0rem) !important;
+  font-size: clamp(0.82rem, 2.4vw, 0.98rem) !important;
   font-weight: 600 !important;
-  line-height: 1.22 !important;
+  line-height: 1.24 !important;
   color: #3a2e2b !important;
   margin: 0 !important;
 }
@@ -1041,20 +1021,20 @@ body.lang-gu .inv-parent-line {
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-  margin: 4px 0 !important;
+  margin: 3px 0 !important;
   line-height: 1 !important;
 }
 
 .inv-amp-symbol {
   font-family: var(--script), "Parisienne", cursive !important;
-  font-size: clamp(1.45rem, 4.4vw, 1.85rem) !important;
+  font-size: clamp(1.3rem, 4.0vw, 1.65rem) !important;
   color: #d8a957 !important;
   text-shadow: 0 0 12px rgba(216, 169, 87, 0.4) !important;
 }
 
 .inv-kicker {
   font-family: "Great Vibes", var(--guj-serif), cursive !important;
-  font-size: clamp(1.18rem, 3.6vw, 1.5rem) !important;
+  font-size: clamp(1.15rem, 3.5vw, 1.45rem) !important;
   font-weight: 400 !important;
   color: #8c1e30 !important;
   line-height: 1.2 !important;
@@ -1080,7 +1060,7 @@ body.lang-gu .inv-parent-line {
 .inv-on-label {
   font-family: var(--body), var(--guj-serif) !important;
   font-style: italic !important;
-  font-size: clamp(0.82rem, 2.4vw, 0.98rem) !important;
+  font-size: clamp(0.76rem, 2.2vw, 0.92rem) !important;
   font-weight: 600 !important;
   color: #6e4a42 !important;
   line-height: 1.15 !important;
@@ -1098,9 +1078,9 @@ body.lang-gu .inv-on-label {
   font-family: 'Playfair Display', var(--display), var(--guj-serif) !important;
   font-variant-numeric: lining-nums !important;
   font-feature-settings: "lnum" 1 !important;
-  font-size: clamp(1.06rem, 3.3vw, 1.34rem) !important;
+  font-size: clamp(0.95rem, 2.95vw, 1.18rem) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.04em !important;
+  letter-spacing: 0.03em !important;
   color: #8c1e30 !important;
   margin: 0 0 2px !important;
   line-height: 1.2 !important;
@@ -1109,15 +1089,15 @@ body.lang-gu .inv-on-label {
 
 body.lang-gu .inv-date {
   font-family: var(--guj-serif) !important;
-  font-size: clamp(0.98rem, 3.0vw, 1.24rem) !important;
+  font-size: clamp(0.9rem, 2.75vw, 1.12rem) !important;
 }
 
 .inv-venue {
   opacity: 1 !important;
   transform: none !important;
   animation: none !important;
-  max-width: 74% !important;
-  line-height: 1.25 !important;
+  max-width: 76% !important;
+  line-height: 1.26 !important;
   margin: 2px auto 0 !important;
   text-align: center !important;
   font-style: normal !important;
@@ -1125,7 +1105,7 @@ body.lang-gu .inv-date {
 
 .inv-venue-bold {
   font-family: 'Playfair Display', var(--display), var(--guj-serif) !important;
-  font-size: clamp(1.02rem, 3.15vw, 1.28rem) !important;
+  font-size: clamp(0.95rem, 2.9vw, 1.16rem) !important;
   font-weight: 700 !important;
   font-style: normal !important;
   color: #3a2e2b !important;
@@ -1136,12 +1116,12 @@ body.lang-gu .inv-date {
 
 body.lang-gu .inv-venue-bold {
   font-family: var(--guj-serif) !important;
-  font-size: clamp(0.94rem, 2.85vw, 1.16rem) !important;
+  font-size: clamp(0.88rem, 2.65vw, 1.08rem) !important;
 }
 
 .inv-venue-normal {
   font-family: var(--body), var(--guj-serif) !important;
-  font-size: clamp(0.80rem, 2.4vw, 0.98rem) !important;
+  font-size: clamp(0.76rem, 2.3vw, 0.94rem) !important;
   font-style: italic !important;
   font-weight: 500 !important;
   color: #4a3b34 !important;
@@ -1152,7 +1132,48 @@ body.lang-gu .inv-venue-bold {
 body.lang-gu .inv-venue-normal {
   font-family: var(--guj-serif) !important;
   font-style: normal !important;
-  font-size: clamp(0.76rem, 2.25vw, 0.92rem) !important;
+  font-size: clamp(0.72rem, 2.15vw, 0.88rem) !important;
+}
+
+@media (max-width: 1023px) {
+  body.lang-en .invite-text-content {
+    top: 48.5% !important;
+  }
+  body.lang-en .inv-blessing-header {
+    margin-bottom: 2px !important;
+  }
+  body.lang-en .inv-blessing-title {
+    font-size: clamp(0.76rem, 2.3vw, 0.92rem) !important;
+    line-height: 1.24 !important;
+  }
+  body.lang-en .inv-thin-line {
+    margin: 3px auto !important;
+  }
+  body.lang-en .inv-person-name {
+    font-size: clamp(1.48rem, 4.7vw, 1.98rem) !important;
+    margin-bottom: 1px !important;
+  }
+  body.lang-en .inv-parent-line {
+    font-size: clamp(0.76rem, 2.2vw, 0.9rem) !important;
+    line-height: 1.24 !important;
+    margin-bottom: 2px !important;
+  }
+  body.lang-en .inv-mid-amp-wrap {
+    margin: 1px 0 !important;
+  }
+  body.lang-en .inv-amp-symbol {
+    font-size: clamp(1.15rem, 3.5vw, 1.45rem) !important;
+  }
+  body.lang-en .inv-venue {
+    max-width: 78% !important;
+  }
+  body.lang-en .inv-venue-bold {
+    font-size: clamp(0.86rem, 2.65vw, 1.06rem) !important;
+  }
+  body.lang-en .inv-venue-normal {
+    font-size: clamp(0.72rem, 2.15vw, 0.88rem) !important;
+    line-height: 1.22 !important;
+  }
 }
 
 /* ===================================================================
@@ -1546,8 +1567,8 @@ body.lang-gu .inv-venue-normal {
 .inv-btn {
   display: inline-block !important;
   padding: 0.68rem 2.4rem !important;
-  background: rgba(6, 13, 11, 0.72) !important;
-  border: 1px solid rgba(216, 169, 87, 0.6) !important;
+  background: rgba(6, 13, 11, 0.84) !important;
+  border: 1px solid rgba(216, 169, 87, 0.65) !important;
   border-radius: 999px !important;
   color: var(--amber-lit) !important;
   font-family: var(--display) !important;
@@ -1555,7 +1576,7 @@ body.lang-gu .inv-venue-normal {
   letter-spacing: 0.22em !important;
   text-transform: uppercase !important;
   text-decoration: none !important;
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.4), inset 0 0 12px rgba(216, 169, 87, 0.15) !important;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45), inset 0 0 12px rgba(216, 169, 87, 0.18) !important;
   backdrop-filter: blur(8px) !important;
   -webkit-backdrop-filter: blur(8px) !important;
   transition: all 0.3s ease !important;
@@ -1578,12 +1599,12 @@ body.lang-gu .inv-venue-normal {
   color: var(--amber-lit) !important;
   text-decoration: none !important;
   cursor: pointer !important;
-  padding: 3px 12px !important;
+  padding: 4px 14px !important;
   border-radius: 12px !important;
-  background: rgba(6, 13, 11, 0.52) !important;
+  background: rgba(6, 13, 11, 0.78) !important;
   backdrop-filter: blur(6px) !important;
   -webkit-backdrop-filter: blur(6px) !important;
-  border: 1px solid rgba(216, 169, 87, 0.3) !important;
+  border: 1px solid rgba(216, 169, 87, 0.52) !important;
   transition: all 0.3s ease !important;
   user-select: none !important;
 }
@@ -1660,106 +1681,60 @@ body.lang-gu .inv-venue-normal {
 }
 
 @media (min-width: 768px) {
-  .invite-card-wrap {
-    padding-bottom: 10svh !important;
-  }
-  .invite-arch-frame {
-    width: min(95vw, 152svh) !important;
-    max-width: 1220px !important;
-    height: 81svh !important;
-    object-fit: fill !important;
-  }
   .invite-text-content {
-    top: 50.5% !important;
+    top: 48.5% !important;
     transform: translate(-50%, -50%) !important;
-    max-width: min(560px, 50vw) !important;
+    max-width: min(500px, 46vw) !important;
     max-height: none !important;
   }
-  .inv-ganesh-wrap {
-    margin: 0 auto 2px !important;
-  }
   .inv-ganesh-img {
-    height: clamp(32px, 4.4svh, 44px) !important;
-    width: auto !important;
-  }
-  .inv-mantras-wrap {
-    margin: 1px auto 3px !important;
-    gap: 1px !important;
+    width: clamp(58px, 6vw, 78px) !important;
   }
   .inv-mantra-line {
-    font-size: clamp(0.76rem, 1.05vw, 0.94rem) !important;
-    line-height: 1.22 !important;
+    font-size: clamp(0.84rem, 1.15vw, 1.0rem) !important;
   }
   .inv-blessing-header {
-    margin-bottom: 3px !important;
+    margin-bottom: 6px !important;
   }
   .inv-blessing-title {
-    font-size: clamp(0.84rem, 1.15vw, 1.0rem) !important;
-    line-height: 1.18 !important;
-  }
-  body.lang-gu .inv-blessing-title {
-    font-size: clamp(0.78rem, 1.08vw, 0.94rem) !important;
+    font-size: clamp(0.88rem, 1.25vw, 1.04rem) !important;
   }
   .inv-thin-line {
-    margin: 3px auto !important;
+    margin: 5px auto !important;
   }
   .inv-person-name {
-    font-size: clamp(1.55rem, 2.35vw, 2.1rem) !important;
-    margin-bottom: 1px !important;
-    line-height: 1.06 !important;
+    font-size: clamp(1.65rem, 2.5vw, 2.2rem) !important;
+    margin-bottom: 3px !important;
   }
   body.lang-gu .inv-person-name {
-    font-size: clamp(1.38rem, 2.0vw, 1.82rem) !important;
-    line-height: 1.16 !important;
+    font-size: clamp(1.45rem, 2.1vw, 1.9rem) !important;
   }
   .inv-parent-line {
-    font-size: clamp(0.78rem, 1.08vw, 0.94rem) !important;
-    line-height: 1.18 !important;
-    margin-bottom: 1px !important;
-  }
-  body.lang-gu .inv-parent-line {
-    font-size: clamp(0.74rem, 1.02vw, 0.88rem) !important;
-    line-height: 1.22 !important;
+    font-size: clamp(0.82rem, 1.18vw, 0.98rem) !important;
+    margin-bottom: 4px !important;
   }
   .inv-mid-amp-wrap {
-    margin: 1px 0 !important;
-  }
-  .inv-amp-symbol {
-    font-size: clamp(1.15rem, 1.7vw, 1.45rem) !important;
+    margin: 4px 0 !important;
   }
   .inv-kicker {
-    margin: 4px 0 3px !important;
+    margin: 8px 0 6px !important;
   }
   .inv-meta {
-    margin-top: 2px !important;
-    gap: 1px !important;
-  }
-  .inv-on-label {
-    font-size: clamp(0.74rem, 1.0vw, 0.88rem) !important;
+    margin-top: 6px !important;
+    gap: 3px !important;
   }
   .inv-date {
-    font-size: clamp(0.94rem, 1.35vw, 1.16rem) !important;
-    margin-bottom: 1px !important;
-  }
-  body.lang-gu .inv-date {
-    font-size: clamp(0.88rem, 1.22vw, 1.08rem) !important;
+    font-size: clamp(0.95rem, 1.4vw, 1.16rem) !important;
+    margin-bottom: 2px !important;
   }
   .inv-venue {
-    margin-top: 1px !important;
-    max-width: 90% !important;
-    line-height: 1.18 !important;
+    margin-top: 2px !important;
   }
   .inv-venue-bold {
-    font-size: clamp(0.96rem, 1.38vw, 1.18rem) !important;
-  }
-  body.lang-gu .inv-venue-bold {
-    font-size: clamp(0.9rem, 1.25vw, 1.1rem) !important;
+    font-size: clamp(1.02rem, 1.55vw, 1.28rem) !important;
   }
   .inv-venue-normal {
-    font-size: clamp(0.76rem, 1.05vw, 0.92rem) !important;
-  }
-  body.lang-gu .inv-venue-normal {
-    font-size: clamp(0.72rem, 1.0vw, 0.86rem) !important;
+    font-size: clamp(0.84rem, 1.2vw, 0.98rem) !important;
   }
 }
 
@@ -2334,7 +2309,7 @@ sup {
 
 .inv-ganesh-img {
   display: block !important;
-  width: clamp(50px, 13.5vw, 68px) !important;
+  width: clamp(46px, 12vw, 58px) !important;
   max-height: none !important;
   height: auto !important;
   object-fit: contain !important;
@@ -2346,25 +2321,41 @@ sup {
 
 @media (min-width: 768px) {
   .inv-ganesh-img {
-    height: clamp(32px, 4.4svh, 44px) !important;
-    width: auto !important;
+    width: clamp(58px, 6vw, 76px) !important;
   }
 }
 
 /* ===================================================================
-   Event Farmans Center Horizontal Alignment & Proportional Sizing
+   Event Farmans Center Horizontal Alignment & Spacious Typography
    =================================================================== */
+.evt-header {
+  padding-top: clamp(148px, 34vw, 200px) !important;
+  padding-bottom: clamp(16px, 3svh, 30px) !important;
+}
+
+.evt-stops {
+  padding-top: clamp(18px, 3svh, 36px) !important;
+  padding-bottom: clamp(48px, 8svh, 90px) !important;
+  gap: clamp(28px, 4.5svh, 48px) !important;
+}
+
+.farman-inter,
+.farman-inter--lotus {
+  opacity: 0.9 !important;
+  margin: clamp(4px, 1svh, 12px) 0 !important;
+}
+
 .farman-stop,
 .farman-stop.farman-left,
 .farman-stop.farman-right {
-  width: min(420px, 92vw) !important;
+  width: min(440px, 94vw) !important;
   align-self: center !important;
   margin-left: auto !important;
   margin-right: auto !important;
 }
 
 .farman-stop--main {
-  width: min(440px, 94vw) !important;
+  width: min(455px, 96vw) !important;
 }
 
 .evt-journey {
@@ -2377,7 +2368,7 @@ sup {
 }
 
 /* ===================================================================
-   Decorative Peacock (Top-Left) & Elephant (Bottom-Right) for Haldi
+   Decorative Peacock (Top-Left) & Elephant (Bottom-Right)
    & Parchment Content Direct Centered Overlay
    =================================================================== */
 .farman-open-wrap {
@@ -2388,7 +2379,7 @@ sup {
 
 .farman-content {
   position: absolute !important;
-  inset: 6.5% 8.5% 8.5% !important;
+  inset: 7.5% 9.5% 9.5% !important;
   display: flex !important;
   flex-direction: column !important;
   align-items: center !important;
@@ -2396,7 +2387,8 @@ sup {
   text-align: center !important;
   z-index: 6 !important;
   box-sizing: border-box !important;
-  padding: 0 clamp(8px, 2vw, 16px) !important;
+  padding: 2% clamp(10px, 2.5vw, 18px) !important;
+  gap: 3px !important;
   pointer-events: none;
   visibility: hidden;
 }
@@ -2412,62 +2404,63 @@ sup {
   display: none !important;
 }
 
-/* Event Farman Internal Typography & Perfect Sizing Inside Parchment */
+/* Event Farman Internal Typography — Larger Fonts & Comfortable Spacing */
 .farman-motif {
-  width: clamp(62px, 16vw, 84px) !important;
-  height: clamp(62px, 16vw, 84px) !important;
+  width: clamp(74px, 20vw, 102px) !important;
+  height: clamp(74px, 20vw, 102px) !important;
   object-fit: contain !important;
   flex-shrink: 0 !important;
-  margin: 0 auto clamp(1px, 0.3svh, 2px) !important;
+  margin: 0 auto 8px !important;
 }
 
 .farman-name {
   font-family: var(--script) !important;
-  font-size: clamp(1.95rem, 5.2vw, 2.65rem) !important;
-  color: #77283a !important;
-  line-height: 1.05 !important;
-  margin: clamp(1px, 0.3svh, 2px) 0 !important;
+  font-size: clamp(2.3rem, 7vw, 3.1rem) !important;
+  color: #8c1e30 !important;
+  line-height: 1.14 !important;
+  margin: 2px 0 8px !important;
   text-align: center !important;
 }
 
 .farman-rule {
-  width: clamp(50px, 13vw, 72px) !important;
+  width: clamp(68px, 18vw, 96px) !important;
   height: 1px !important;
-  margin: clamp(2px, 0.3svh, 4px) auto !important;
-  background: linear-gradient(90deg, transparent, rgba(216, 169, 87, 0.5), transparent) !important;
+  margin: 6px auto 10px !important;
+  background: linear-gradient(90deg, transparent, rgba(216, 169, 87, 0.55), transparent) !important;
 }
 
 .farman-datetime {
   font-family: var(--display) !important;
-  font-size: clamp(0.82rem, 2.3vw, 1.02rem) !important;
+  font-size: clamp(0.98rem, 3.1vw, 1.22rem) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.11em !important;
+  letter-spacing: 0.1em !important;
   text-transform: uppercase !important;
   color: #8c1e30 !important;
-  line-height: 1.22 !important;
-  margin: clamp(1px, 0.2svh, 2px) 0 !important;
+  line-height: 1.48 !important;
+  margin: 4px 0 10px !important;
   text-align: center !important;
 }
 
 .farman-venue {
   font-family: var(--display) !important;
   font-style: italic !important;
-  font-size: clamp(0.88rem, 2.5vw, 1.1rem) !important;
+  font-size: clamp(0.94rem, 2.85vw, 1.14rem) !important;
   color: #3e2b22 !important;
-  opacity: 0.88 !important;
-  line-height: 1.2 !important;
-  margin: clamp(1px, 0.2svh, 2px) 0 !important;
+  opacity: 0.9 !important;
+  line-height: 1.42 !important;
+  max-width: 86% !important;
+  margin: 6px auto 10px !important;
   text-align: center !important;
 }
 
 .farman-subtitle {
   font-family: var(--display) !important;
   font-style: italic !important;
-  font-size: clamp(0.78rem, 2.1vw, 0.94rem) !important;
+  font-size: clamp(0.9rem, 2.65vw, 1.08rem) !important;
   color: #553e34 !important;
-  opacity: 0.75 !important;
-  line-height: 1.18 !important;
-  margin: clamp(1px, 0.2svh, 2px) 0 clamp(3px, 0.5svh, 5px) !important;
+  opacity: 0.8 !important;
+  line-height: 1.4 !important;
+  margin: 6px 0 10px !important;
   text-align: center !important;
 }
 
@@ -2475,9 +2468,9 @@ sup {
   display: inline-flex !important;
   align-items: center !important;
   gap: 5px !important;
-  padding: 3px 14px !important;
+  padding: 6px 18px !important;
   font-family: var(--display) !important;
-  font-size: clamp(0.72rem, 1.9vw, 0.82rem) !important;
+  font-size: clamp(0.78rem, 2.25vw, 0.92rem) !important;
   letter-spacing: 0.08em !important;
   text-transform: uppercase !important;
   color: #8c1e30 !important;
@@ -2485,7 +2478,7 @@ sup {
   border: 1px solid rgba(166, 56, 79, 0.4) !important;
   border-radius: 999px !important;
   text-decoration: none !important;
-  margin-top: 2px !important;
+  margin-top: 8px !important;
 }
 
 .farman-motif-decor {
@@ -2634,12 +2627,22 @@ body.lang-gu .farman-name {
   font-family: var(--guj-serif) !important;
   font-style: normal !important;
   font-weight: 700 !important;
-  font-size: clamp(1.75rem, 4.8vw, 2.35rem) !important;
-  line-height: 1.24 !important;
+  font-size: clamp(2.05rem, 6.2vw, 2.75rem) !important;
+  line-height: 1.28 !important;
+  margin: 2px 0 8px !important;
   color: #8c1e30 !important;
 }
 
-body.lang-gu .farman-datetime,
+body.lang-gu .farman-datetime {
+  font-family: var(--guj-serif) !important;
+  font-size: clamp(1.02rem, 3.2vw, 1.24rem) !important;
+  line-height: 1.54 !important;
+  margin: 4px 0 10px !important;
+  letter-spacing: 0.02em !important;
+  text-transform: none !important;
+  font-style: normal !important;
+}
+
 body.lang-gu .farman-venue,
 body.lang-gu .farman-subtitle,
 body.lang-gu .farman-hosts,
@@ -2652,44 +2655,121 @@ body.lang-gu .farman-map {
 
 .farman-hosts {
   font-family: var(--display), var(--guj-serif) !important;
-  font-size: clamp(0.76rem, 2.25vw, 0.94rem) !important;
+  font-size: clamp(0.88rem, 2.65vw, 1.08rem) !important;
   font-weight: 600 !important;
-  line-height: 1.28 !important;
+  line-height: 1.44 !important;
   color: #3e2b22 !important;
-  margin: clamp(3px, 0.4svh, 5px) 0 !important;
+  margin: 6px 0 10px !important;
   text-align: center !important;
 }
 
 .farman-stop[data-event="mameru"] .farman-motif {
-  width: clamp(46px, 12vw, 62px) !important;
-  height: clamp(46px, 12vw, 62px) !important;
-  margin-bottom: 1px !important;
+  width: clamp(58px, 15vw, 76px) !important;
+  height: clamp(58px, 15vw, 76px) !important;
+  margin-bottom: 4px !important;
 }
 
 .farman-stop[data-event="mameru"] .farman-name {
-  font-size: clamp(1.6rem, 4.4vw, 2.2rem) !important;
-  margin: 0 !important;
+  font-size: clamp(1.95rem, 5.6vw, 2.55rem) !important;
+  margin: 0 0 4px !important;
 }
 
 .farman-stop[data-event="mameru"] .farman-rule {
-  margin: 2px auto !important;
+  margin: 4px auto 6px !important;
 }
 
 .farman-stop[data-event="mameru"] .farman-datetime {
-  font-size: clamp(0.74rem, 2.1vw, 0.9rem) !important;
-  line-height: 1.2 !important;
+  font-size: clamp(0.88rem, 2.6vw, 1.08rem) !important;
+  line-height: 1.38 !important;
+  margin: 2px 0 6px !important;
 }
 
 .farman-stop[data-event="mameru"] .farman-hosts {
-  font-size: clamp(0.72rem, 2.0vw, 0.88rem) !important;
-  line-height: 1.22 !important;
-  margin: 2px 0 !important;
+  font-size: clamp(0.84rem, 2.45vw, 1.02rem) !important;
+  line-height: 1.38 !important;
+  margin: 4px 0 6px !important;
 }
 
 .farman-stop[data-event="mameru"] .farman-venue {
-  font-size: clamp(0.76rem, 2.1vw, 0.92rem) !important;
+  font-size: clamp(0.88rem, 2.6vw, 1.06rem) !important;
   font-weight: 600 !important;
-  margin: 1px 0 3px !important;
+  margin: 4px 0 6px !important;
+}
+
+@media (min-width: 1024px) {
+  .evt-header {
+    padding-top: clamp(190px, 18vw, 290px) !important;
+    padding-bottom: clamp(24px, 4svh, 44px) !important;
+  }
+  .evt-journey {
+    max-width: min(980px, 90vw) !important;
+  }
+  .evt-stops {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    align-items: start !important;
+    justify-items: center !important;
+    column-gap: clamp(32px, 4.5vw, 68px) !important;
+    row-gap: clamp(48px, 7svh, 80px) !important;
+    padding-left: clamp(16px, 2vw, 28px) !important;
+    padding-right: clamp(16px, 2vw, 28px) !important;
+  }
+  .farman-inter {
+    display: none !important;
+  }
+  .farman-stop,
+  .farman-stop.farman-left,
+  .farman-stop.farman-right {
+    width: min(100%, 415px) !important;
+    align-self: start !important;
+    justify-self: center !important;
+  }
+  .farman-stop--main {
+    width: min(100%, 425px) !important;
+  }
+  .farman-motif {
+    width: clamp(78px, 7.5vw, 108px) !important;
+    height: clamp(78px, 7.5vw, 108px) !important;
+    margin-bottom: 8px !important;
+  }
+  .farman-name {
+    font-size: clamp(2.35rem, 2.8vw, 3.1rem) !important;
+  }
+  body.lang-gu .farman-name {
+    font-size: clamp(2.0rem, 2.4vw, 2.6rem) !important;
+  }
+  .farman-datetime {
+    font-size: clamp(0.95rem, 1.15vw, 1.16rem) !important;
+    line-height: 1.48 !important;
+  }
+  body.lang-gu .farman-datetime {
+    font-size: clamp(1.0rem, 1.2vw, 1.18rem) !important;
+  }
+  .farman-hosts {
+    font-size: clamp(0.88rem, 1.05vw, 1.05rem) !important;
+    line-height: 1.42 !important;
+  }
+  .farman-venue {
+    font-size: clamp(0.96rem, 1.18vw, 1.16rem) !important;
+  }
+  .farman-subtitle {
+    font-size: clamp(0.88rem, 1.05vw, 1.06rem) !important;
+  }
+  .farman-stop[data-event="mameru"] .farman-motif {
+    width: clamp(62px, 6vw, 82px) !important;
+    height: clamp(62px, 6vw, 82px) !important;
+  }
+  .farman-stop[data-event="mameru"] .farman-name {
+    font-size: clamp(1.9rem, 2.2vw, 2.4rem) !important;
+  }
+  .farman-stop[data-event="mameru"] .farman-datetime {
+    font-size: clamp(0.86rem, 1.02vw, 1.04rem) !important;
+    line-height: 1.36 !important;
+  }
+  .farman-stop[data-event="mameru"] .farman-hosts {
+    font-size: clamp(0.82rem, 0.96vw, 0.98rem) !important;
+    line-height: 1.36 !important;
+  }
 }
 
 body.lang-gu .rsvp-headline,
@@ -2789,8 +2869,8 @@ body.lang-gu .rsvp-cal-btn {
   }
 
   .inv-cta {
-    bottom: clamp(6px, 1.3svh, 14px) !important;
-    gap: 4px !important;
+    bottom: clamp(8px, 1.8svh, 18px) !important;
+    gap: 5px !important;
   }
 
   .inv-scroll-guide {
@@ -2828,68 +2908,18 @@ body.lang-gu .rsvp-cal-btn {
     justify-content: center !important;
     text-align: center !important;
   }
-
-  /* Ensure Mobile English Screen 03 stays 100% clear of arch scallop, pillars, & corner lotuses */
-  body.lang-en .invite-text-content {
-    top: 48.5% !important;
-  }
-  body.lang-en .inv-ganesh-img {
-    width: clamp(46px, 12vw, 58px) !important;
-  }
-  body.lang-en .inv-mantra-line {
-    font-size: clamp(0.58rem, 1.8vw, 0.78rem) !important;
-  }
-  body.lang-en .inv-blessing-title {
-    font-size: clamp(0.76rem, 2.3vw, 0.94rem) !important;
-    line-height: 1.22 !important;
-  }
-  body.lang-en .inv-thin-line {
-    margin: 4px auto !important;
-  }
-  body.lang-en .inv-person-name {
-    font-size: clamp(1.52rem, 4.9vw, 2.05rem) !important;
-    margin-bottom: 2px !important;
-  }
-  body.lang-en .inv-parent-line {
-    font-size: clamp(0.74rem, 2.18vw, 0.92rem) !important;
-    line-height: 1.22 !important;
-    max-width: 90% !important;
-    margin: 0 auto 2px !important;
-  }
-  body.lang-en .inv-mid-amp-wrap {
-    margin: 2px 0 !important;
-  }
-  body.lang-en .inv-on-label {
-    font-size: clamp(0.68rem, 2.0vw, 0.84rem) !important;
-    line-height: 1.05 !important;
-  }
-  body.lang-en .inv-date {
-    font-size: clamp(0.95rem, 2.9vw, 1.18rem) !important;
-    margin-bottom: 1px !important;
-  }
-  body.lang-en .inv-venue {
-    max-width: 82% !important;
-    margin-top: 1px !important;
-  }
-  body.lang-en .inv-venue-bold {
-    font-size: clamp(0.92rem, 2.8vw, 1.14rem) !important;
-  }
-  body.lang-en .inv-venue-normal {
-    font-size: clamp(0.72rem, 2.1vw, 0.88rem) !important;
-    line-height: 1.22 !important;
-  }
 }
 
 @media (min-width: 768px) {
   .invite-text-content {
-    top: 50.5% !important;
-    max-width: min(560px, 50vw) !important;
+    top: 51.5% !important;
+    max-width: min(460px, 44vw) !important;
   }
   .inv-venue {
-    max-width: 90% !important;
+    max-width: 92% !important;
   }
   .inv-cta {
-    bottom: clamp(8px, 1.5svh, 18px) !important;
+    bottom: clamp(14px, 2.2svh, 28px) !important;
   }
 }
 
