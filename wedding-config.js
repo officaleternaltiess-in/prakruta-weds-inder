@@ -37,40 +37,40 @@ window.__WEDDING_CONFIG__ = {
   // Complete verified bilingual content (No machine translation gaps)
   i18n: {
     gu: {
-      pageTitle: "પ્રકૃતા અને ઇન્દ્ર — લગ્ન આમંત્રણ | Eternal Tiess",
+      pageTitle: "પ્રકૃતા અને ઇન્દર — લગ્ન આમંત્રણ | Eternal Tiess",
       skipIntro: "આગળ વધો",
-      ropeAria: "પ્રકૃતા અને ઇન્દ્રના લગ્ન મહોત્સવમાં પ્રવેશવા માટે દોરી ખેંચો",
+      ropeAria: "પ્રકૃતા અને ઇન્દરના લગ્ન મહોત્સવમાં પ્રવેશવા માટે દોરી ખેંચો",
       pullLabel: "ઉત્સવ પ્રકાશિત કરવા દોરી ખેંચો",
       pullFeedback: "મંગલ પ્રસંગની શરૂઆત થઈ રહી છે...",
       // Page 1 Mantras (always Gujarati)
       introMantra1: "|| શ્રી ગણેશાય નમઃ ||",
       introMantra2: "|| શ્રી ચામુંડા માતાય નમઃ ||",
       // Screen 02 Names (Bride Side: Prakruta Weds Inder)
-      introBride: "પ્રકૃતા",
+      introBride: "ચિ. પ્રકૃતા",
       introWeds: "સંગ",
-      introGroom: "ઇન્દ્ર",
+      introGroom: "ચિ. ઇન્દર",
       introDateHtml: "૨૯ જાન્યુઆરી ૨૦૨૭",
       introVenue: "પાલનપુર, ગુજરાત",
       lotusCta: "પ્રવેશ કરવા કમળને સ્પર્શ કરો",
-      lotusAria: "પ્રકૃતા અને ઇન્દ્રના લગ્ન આમંત્રણમાં પ્રવેશવા કમળને સ્પર્શ કરો",
+      lotusAria: "પ્રકૃતા અને ઇન્દરના લગ્ન આમંત્રણમાં પ્રવેશવા કમળને સ્પર્શ કરો",
 
       // Page 2 Main Invitation Arch
       invMantrasLine1: "|| જય સધી માં ||\u00A0\u00A0|| જય સિકોતર માં ||",
-      invMantrasLine2: "|| જય નારસંગવીર મહારાજ ||\u00A0\u00A0|| જય ગોગા મહારાજ ||",
-      invBlessingHtml: "અત્યંત હર્ષ અને ઉલ્લાસ સાથે, અમે આપને<br>શુભ લગ્ન પ્રસંગે સહર્ષ આમંત્રિત કરીએ છીએ",
-      brideName: "પ્રકૃતા",
+      invMantrasLine2: "|| જય નારસંગાવીર મહારાજ ||\u00A0\u00A0|| જય ગોગા મહારાજ ||",
+      invBlessingHtml: "સહર્ષ ખુશાલી સાથે અને અમારા કુળદેવી શ્રી ચામુંડા માતાજીની અસીમ કૃપાથી, અમે આપને શુભ લગ્ન પ્રસંગે આમંત્રિત કરીએ છીએ.",
+      brideName: "ચિ. પ્રકૃતા",
       brideLinesHtml:
         "શ્રીમતી રીટા દિનેશ પંચાલ અને<br>" +
         "શ્રી દિનેશ રામજી પંચાલની સુપુત્રી<br>" +
         "પાર્થ દિનેશ પંચાલની બહેન<br>" +
-        "મૂળ વતન – પાટોસણ, ગુજરાત",
-      groomName: "ઇન્દ્ર",
+        "મૂળ વતન – પટોસણ, ગુજરાત",
+      groomName: "ચિ. ઇન્દર",
       groomLinesHtml:
         "શ્રીમતી માર્ગરેટ રાવત અને<br>" +
         "સ્વ. શ્રી જગત સિંહ રાવતના સુપુત્ર<br>" +
         "મૂળ વતન – તલ્લી ચમ્યારી દેઘાટ, ઉત્તરાખંડ",
       invOnLabel: "તા.",
-      invDateHtml: "૨૯ જાન્યુઆરી ૨૦૨૭ ના રોજ",
+      invDateHtml: "૨૯ જાન્યુઆરી ૨૦૨૭",
       invVenueBold: "અલાઈવ રેસ્ટોરન્ટ એન્ડ પાર્ટી પ્લોટ,",
       invVenueNormal: "જોદનાપુર પાસે, ડીસા – પાલનપુર હાઈવે,<br>પાલનપુર.",
       scrollExplore: "આગળ જોવા સ્ક્રોલ કરો",
@@ -208,7 +208,7 @@ window.__WEDDING_CONFIG__ = {
 
       // RSVP / Countdown / Calendar Section
       rsvpEyebrow: "શુભ ઉત્સવમાં સહભાગી બનો",
-      rsvpHeadline: "શું આપ પધારશો?",
+      rsvpHeadline: "લગ્નમાં જરૂરથી પધારજો.",
       rsvpBody: "અમારા હૃદયમાં આપના માટે ખાસ સ્થાન છે. આપની સ્નેહભરી ઉપસ્થિતિ અમારા પ્રસંગને વધુ મધુર બનાવશે.",
       cdTitle: "શુભ લગ્નની ઘડીઓ",
       cdDays: "દિવસ",
@@ -267,8 +267,8 @@ window.__WEDDING_CONFIG__ = {
 
       // Page 2 Main Invitation Arch (Mantras stay Gujarati; rest in English matching PDF Page 2)
       invMantrasLine1: "|| જય સધી માં ||\u00A0\u00A0|| જય સિકોતર માં ||",
-      invMantrasLine2: "|| જય નારસંગવીર મહારાજ ||\u00A0\u00A0|| જય ગોગા મહારાજ ||",
-      invBlessingHtml: "With immense joy and happiness, we cordially invite<br>you to celebrate the wedding ceremony of",
+      invMantrasLine2: "|| જય નારસંગાવીર મહારાજ ||\u00A0\u00A0|| જય ગોગા મહારાજ ||",
+      invBlessingHtml: "With the divine blessings of our Kuldevi, Shri Chamunda Mataji, we joyfully invite you to celebrate the wedding ceremony of",
       brideName: "Prakruta",
       brideLinesHtml:
         "D/o Smt. Rita Dinesh Panchal &amp;<br>" +
@@ -281,7 +281,7 @@ window.__WEDDING_CONFIG__ = {
         "Late Shri Jagat Singh Rawat<br>" +
         "Native Village – Talli Chamyari Deghat, Uttarakhand",
       invOnLabel: "On",
-      invDateHtml: "29<sup>th</sup> January 2027 At",
+      invDateHtml: "29<sup>th</sup> January 2027",
       invVenueBold: "Alive Restaurant &amp; Party Plot,",
       invVenueNormal: "Near Jodnapur, Deesa –<br>Palanpur Highway, Palanpur.",
       scrollExplore: "SCROLL TO EXPLORE",
@@ -418,7 +418,7 @@ window.__WEDDING_CONFIG__ = {
 
       // RSVP / Countdown / Calendar Section
       rsvpEyebrow: "JOIN THE CELEBRATION",
-      rsvpHeadline: "Will you join us?",
+      rsvpHeadline: "Celebrate this joyous occasion with us.",
       rsvpBody: "We have saved a place in our hearts for you. Your presence will make our celebration even more special.",
       cdTitle: "COUNTDOWN TO CELEBRATION",
       cdDays: "Days",
@@ -505,8 +505,8 @@ window.__WEDDING_CONFIG__ = {
   // Music Audio Configuration
   music: {
     enabled: true,
-    src: "assets/song/vaaroon.mp3",
-    startTime: 18,
-    title: "Prakruta Weds Inder — Vaaroon"
+    src: "assets/song/wedding_song.mp3",
+    startTime: 0,
+    title: "Prakruta Weds Inder — Vela Milan Ni"
   }
 };

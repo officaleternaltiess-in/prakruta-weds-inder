@@ -115,7 +115,7 @@
 
     const startTime = (forceStartTime !== null)
       ? forceStartTime
-      : ((cfg.music && typeof cfg.music.startTime === 'number') ? cfg.music.startTime : 18);
+      : ((cfg.music && typeof cfg.music.startTime === 'number') ? cfg.music.startTime : 0);
 
     try {
       if (bgMusic.currentTime < 1 || Math.abs(bgMusic.currentTime - startTime) > 300) {
@@ -165,7 +165,7 @@
 
   function initMusic() {
     if (!bgMusic) return;
-    const songSrc = (cfg.music && cfg.music.src) || "assets/song/vaaroon.mp3";
+    const songSrc = (cfg.music && cfg.music.src) || "assets/song/wedding_song.mp3";
     if (bgMusic.getAttribute('src') !== songSrc) {
       bgMusic.src = songSrc;
     }
@@ -174,7 +174,7 @@
       bgMusic.load();
     } catch (_) {}
 
-    const startTime = (cfg.music && typeof cfg.music.startTime === 'number') ? cfg.music.startTime : 18;
+    const startTime = (cfg.music && typeof cfg.music.startTime === 'number') ? cfg.music.startTime : 0;
     bgMusic.addEventListener('loadedmetadata', () => {
       try {
         if (bgMusic.currentTime < startTime) {
@@ -362,7 +362,7 @@
     introTriggered = true;
 
     Sound.bell();
-    playBgMusic(18);
+    playBgMusic();
 
     if (introEl) introEl.classList.remove('is-waiting');
     if (ropeButton) {
