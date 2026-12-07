@@ -2847,20 +2847,29 @@ body.lang-gu .rsvp-cal-btn {
   .floating-menu {
     right: 8px !important;
     bottom: 10px !important;
+    align-items: center !important;
     gap: 2px !important;
   }
 
   .music-toggle {
-    width: 46px !important;
-    height: 46px !important;
+    width: 44px !important;
+    height: 44px !important;
     margin-right: 0 !important;
-    margin-bottom: 0 !important;
+    margin-bottom: -4px !important;
+    overflow: visible !important;
     opacity: 0.92 !important;
   }
 
+  .music-toggle.is-playing {
+    opacity: 1 !important;
+  }
+
   .music-icon-img {
-    width: 100% !important;
-    height: 100% !important;
+    width: 64px !important;
+    height: 64px !important;
+    max-width: none !important;
+    max-height: none !important;
+    flex-shrink: 0 !important;
   }
 
   .menu-toggle {
@@ -2869,8 +2878,8 @@ body.lang-gu .rsvp-cal-btn {
   }
 
   .compass-img {
-    width: 100% !important;
-    height: 100% !important;
+    width: 44px !important;
+    height: 44px !important;
   }
 
   .menu-panel {
@@ -2994,6 +3003,32 @@ body.lang-gu .rsvp-cal-btn {
   .inv-cta {
     bottom: clamp(10px, 1.6svh, 22px) !important;
     gap: 4px !important;
+  }
+  .floating-menu {
+    align-items: center !important;
+    gap: 2px !important;
+  }
+  .music-toggle {
+    width: 72px !important;
+    height: 72px !important;
+    margin-right: 0 !important;
+    margin-bottom: -6px !important;
+    overflow: visible !important;
+  }
+  .music-icon-img {
+    width: 105px !important;
+    height: 105px !important;
+    max-width: none !important;
+    max-height: none !important;
+    flex-shrink: 0 !important;
+  }
+  .menu-toggle {
+    width: 72px !important;
+    height: 72px !important;
+  }
+  .compass-img {
+    width: 72px !important;
+    height: 72px !important;
   }
 }
 
