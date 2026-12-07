@@ -123,7 +123,7 @@
 
 /* Closing Section Polish */
 .rsvp-closing-frame {
-  max-width: min(440px, 94vw) !important;
+  max-width: min(480px, 94vw) !important;
   padding: clamp(32px, 5.5svh, 50px) clamp(16px, 4vw, 32px) !important;
 }
 
@@ -164,11 +164,11 @@
 
 .closing-member-line {
   font-family: var(--display) !important;
-  font-size: clamp(0.92rem, 2.7vw, 1.22rem) !important;
+  font-size: clamp(0.86rem, 2.5vw, 1.18rem) !important;
   font-weight: 500 !important;
   letter-spacing: 0.02em !important;
   color: var(--ivory) !important;
-  line-height: 1.3 !important;
+  line-height: 1.32 !important;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7) !important;
   margin: 0 !important;
   white-space: nowrap !important;
@@ -181,7 +181,7 @@
   font-size: clamp(0.92rem, 2.5vw, 1.15rem) !important;
   color: #eeddc3 !important;
   letter-spacing: 0.02em !important;
-  margin-top: 2px !important;
+  margin-top: clamp(8px, 1.5svh, 14px) !important;
   white-space: nowrap !important;
 }
 

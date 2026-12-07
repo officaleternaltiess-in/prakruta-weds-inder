@@ -1454,7 +1454,7 @@
 
     if (!daysEl || !hoursEl || !minsEl || !secsEl) return;
 
-    const targetISO = (cfg.countdown && cfg.countdown.targetISO) || '2027-01-29T08:00:00+05:30';
+    const targetISO = (cfg.countdown && cfg.countdown.targetISO) || '2027-01-29T11:00:00+05:30';
     const targetTime = new Date(targetISO).getTime();
 
     function update() {

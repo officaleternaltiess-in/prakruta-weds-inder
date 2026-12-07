@@ -225,8 +225,8 @@ window.__WEDDING_CONFIG__ = {
       warmRegardsTitle: "સ્નેહાધીન",
       closingMembers: [
         "પાર્થ દિનેશ પંચાલ",
-        "શ્રીમતી રીટા દિનેશ પંચાલ",
-        "શ્રી દિનેશ રામજી પંચાલ",
+        "શ્રીમતી રીટા અને શ્રી દિનેશ રામજી પંચાલ",
+        "શ્રીમતી માર્ગરેટ અને સ્વ. શ્રી જગત સિંહ રાવત",
         "પંચાલ અને રાવત પરિવાર"
       ],
       closingDateHtml: "<strong>૨૯ જાન્યુઆરી ૨૦૨૭ &middot; પાલનપુર, ગુજરાત</strong>",
@@ -435,8 +435,8 @@ window.__WEDDING_CONFIG__ = {
       warmRegardsTitle: "With Warm Regards",
       closingMembers: [
         "Parth Dinesh Panchal",
-        "Smt. Rita Dinesh Panchal",
-        "Shri Dinesh Ramji Panchal",
+        "Smt. Rita &amp; Shri Dinesh Ramji Panchal",
+        "Smt. Margrate &amp; Late Shri Jagat Singh Rawat",
         "Panchal &amp; Rawat Families"
       ],
       closingDateHtml: "<strong>29<sup>th</sup> January 2027 &middot; Palanpur, Gujarat</strong>",
@@ -484,9 +484,9 @@ window.__WEDDING_CONFIG__ = {
     ]
   },
 
-  // Countdown Configuration (29 Jan 2027, 8:00 AM / 11:00 AM IST -> keeping wedding morning 8:00 AM or 11:00 AM? Let's set 12:18 PM Muhurat or 11:00 AM Baraat — original was 11:00 AM, let's keep 08:00 AM Rudu Mameru or 12:18 PM Vivah! Setting 2027-01-29T08:00:00+05:30 or 11:00:00+05:30: wait — starting with 08:00 AM starts the celebration day cleanly!)
+  // Countdown Configuration (29 Jan 2027, 11:00 AM IST — synced identically with Groom Side)
   countdown: {
-    targetISO: "2027-01-29T08:00:00+05:30",
+    targetISO: "2027-01-29T11:00:00+05:30",
     timezone: "Asia/Kolkata"
   },
 
